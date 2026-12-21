@@ -8,21 +8,21 @@ Entry for the make.fun bounty [Text From Dad](https://make.fun/bounty/u-ikancesi
 
 ## The line
 
-> Nice place. Couch won't fit, sink's leaking, plant's dead, and you're not in it. Saturday 9am, tools loaded, mother riding shotgun. -Dad
+> how do i tell my son i sent $500 instead of $50 and his mother cannot know also he is reading this hi son delete this bring pie sunday
 
 ## Why it works
 
-The kid sent a proud photo of the new place. Dad zoomed in and
-audited it: couch won't fit, sink's leaking, plant's dead. Three
-verdicts in one breath, each one proof he studied the picture far
-longer than anyone asked.
+Dad meant to ask the internet a question. He asked his son
+instead: how do I tell my son I sent $500 instead of $50, and his
+mother cannot know. The extra zero is the whole disaster, and
+mother, who cannot know, is the second character running the
+budget from offstage.
 
-Then the beat that reinterprets the audit: and you're not in it.
-The room is empty, and the inspector turns back into a father
-checking on his kid. The close is dad logistics, no negotiation:
-Saturday 9am, tools loaded, mother riding shotgun. Tools fix the
-sink. Mother fixes everything else. Two parents in a truck at 9am
-is the whole childhood in one image.
+Then the line reinterprets itself: also he is reading this. The
+search query becomes a confession delivered to the one person it
+was about, and Dad issues cover-up orders in the same lowercase
+run-on. Hi son. Delete this. Bring pie Sunday. A dad who cannot
+work the phone can still work a dinner table.
 
 ## Run it
 

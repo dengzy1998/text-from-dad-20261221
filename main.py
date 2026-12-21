@@ -1,29 +1,25 @@
 #!/usr/bin/env python3
-"""Text From Dad: mother riding shotgun.
+"""Text From Dad v2: the search bar that was not a search bar.
 
-A kid sends Dad a proud photo of the new place. Dad does not reply
-the way the kid hoped. He zooms in, the way dads do, and audits the
-photograph like a building inspector who also happens to be family.
+Dad meant to ask the internet a question. He asked his son instead,
+in the same breath, without noticing: how do I tell my son I sent
+$500 instead of $50, and his mother cannot know. The extra zero is
+the whole disaster, ten times the money, and the number is not
+decoration. It is the consequence he is now trying to unsend.
 
-The line escalates in three beats. First the compliment that is not
-really a compliment: nice place. Then the evidence, read straight
-off the photo in one breath: the couch will not fit, the sink is
-leaking, the plant is dead. Each item is a small dad verdict, and
-together they say he studied this picture far longer than anyone
-asked him to.
+Then the line reinterprets itself. Also he is reading this. The
+search query becomes a confession delivered to the one person it
+was about, and Dad, mid-panic, does what dads do: he issues orders
+to cover the accident. Hi son. Delete this. Bring pie Sunday. The
+cover-up and the Sunday appointment arrive in the same lowercase
+run-on, because a dad who cannot work the phone can still work a
+dinner table, and pie is how this family settles accounts.
 
-Then the item that reinterprets the whole audit: and you're not in
-it. The kid sent a photo of an empty room, and Dad noticed the one
-thing actually missing. That is the warmth under the bluntness, and
-the funniest line on the list, because the inspector turns back
-into a father checking whether his kid is alright.
-
-The close is pure dad logistics. No discussion, no asking: Saturday
-9am, tools loaded, mother riding shotgun. Tools fix the sink.
-Mother fixes everything else, including the empty room. Two parents
-in a truck at 9am is the whole childhood in one image, and the kid
-asked for none of it and gets all of it, signed by Dad like a work
-order: after the plan, not before it.
+Mother is the second character even in absentia: she cannot know,
+which tells the kid everything about who really runs the budget.
+No capital letters, no signature, no punctuation to speak of. A
+real dad typed this into the wrong box and hit send, and the
+authenticity is the joke: the kid is reading his own search query.
 
 Mechanically, this program assembles the line from its clauses,
 validates that the result is a single line of between 1 and 160
@@ -41,15 +37,14 @@ import sys
 from pathlib import Path
 
 # The line is built clause by clause so each beat is visible in the
-# source: the flat compliment, the three photo diagnoses in one
-# breath, the missing kid who reinterprets the audit, and the
-# Saturday rescue Dad schedules without asking, tools in the truck
-# bed and mother in the passenger seat where she supervises both.
-# The signature rides on the last clause, after the plan is set.
+# source, in order: the search query Dad typed to his son by accident, the
+# extra zero and the mother who cannot know, the moment he realizes
+# the kid is reading it, and the cover-up orders that end, the way
+# all dad emergencies end, with pie on Sunday.
 CLAUSES = [
-    "Nice place.",
-    "Couch won't fit, sink's leaking, plant's dead, and you're not in it.",
-    "Saturday 9am, tools loaded, mother riding shotgun. -Dad",
+    "how do i tell my son i sent $500 instead of $50",
+    "and his mother cannot know",
+    "also he is reading this hi son delete this bring pie sunday",
 ]
 
 
