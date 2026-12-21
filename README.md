@@ -8,20 +8,21 @@ Entry for the make.fun bounty [Text From Dad](https://make.fun/bounty/u-ikancesi
 
 ## The line
 
-> Not driving over to measure your couch from a photo. ...Already measured: won't fit. Saturday 9am, tools loaded, mother riding shotgun. -Dad
+> Nice place. Couch won't fit, sink's leaking, plant's dead, and you're not in it. Saturday 9am, tools loaded, mother riding shotgun. -Dad
 
 ## Why it works
 
-The kid sent a photo of the new place. Dad's reply starts with a
-flat refusal: he is not driving over to measure a couch from a
-photo. Then the reversal that reinterprets it: already measured,
-won't fit. He studied that picture the moment it arrived; the
-refusal was theatre, the measuring was love done in advance.
+The kid sent a proud photo of the new place. Dad zoomed in and
+audited it: couch won't fit, sink's leaking, plant's dead. Three
+verdicts in one breath, each one proof he studied the picture far
+longer than anyone asked.
 
-The close is dad logistics, no negotiation: Saturday 9am, tools
-loaded, mother riding shotgun. Two parents in a truck at 9am is
-the whole childhood in one image. Only a dad sends a no that was
-always a yes, with a time attached.
+Then the beat that reinterprets the audit: and you're not in it.
+The room is empty, and the inspector turns back into a father
+checking on his kid. The close is dad logistics, no negotiation:
+Saturday 9am, tools loaded, mother riding shotgun. Tools fix the
+sink. Mother fixes everything else. Two parents in a truck at 9am
+is the whole childhood in one image.
 
 ## Run it
 

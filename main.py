@@ -1,29 +1,29 @@
 #!/usr/bin/env python3
-"""Text From Dad: already measured.
+"""Text From Dad: mother riding shotgun.
 
-A kid sends Dad a photo of the new place and, somewhere in the
-message, the hope that Dad will come and help with the couch. Dad
-replies the way dads reply: first the refusal, flat and complete.
-He is not driving over to measure a couch from a photo. Case closed.
+A kid sends Dad a proud photo of the new place. Dad does not reply
+the way the kid hoped. He zooms in, the way dads do, and audits the
+photograph like a building inspector who also happens to be family.
 
-Except the case was never open, because the second beat reverses
-the first: already measured, won't fit. He studied that photo the
-moment it arrived, the way he studies every photo his kid sends,
-and the verdict was in before the refusal was typed. The refusal
-was theatre. The measuring was love, done in advance, without
-being asked and without saying so until now.
+The line escalates in three beats. First the compliment that is not
+really a compliment: nice place. Then the evidence, read straight
+off the photo in one breath: the couch will not fit, the sink is
+leaking, the plant is dead. Each item is a small dad verdict, and
+together they say he studied this picture far longer than anyone
+asked him to.
 
-Then the appointment, set by him, not negotiated: Saturday 9am.
-Tools loaded, because a dad who has measured the couch has already
-planned the rescue. And mother riding shotgun, the second rescuer,
-the one who brings food, opinions, and the authority to declare
-the new place a home. Two parents in a truck at 9am is the whole
-childhood in one image, and the kid asked for none of it and gets
-all of it.
+Then the item that reinterprets the whole audit: and you're not in
+it. The kid sent a photo of an empty room, and Dad noticed the one
+thing actually missing. That is the warmth under the bluntness, and
+the funniest line on the list, because the inspector turns back
+into a father checking whether his kid is alright.
 
-That stack is the joke and the truth at once: refusal, secret
-preparation, unilateral schedule, both parents mobilised. Only a
-dad sends a no that was always a yes, with a time attached.
+The close is pure dad logistics. No discussion, no asking: Saturday
+9am, tools loaded, mother riding shotgun. Tools fix the sink.
+Mother fixes everything else, including the empty room. Two parents
+in a truck at 9am is the whole childhood in one image, and the kid
+asked for none of it and gets all of it, signed by Dad like a work
+order: after the plan, not before it.
 
 Mechanically, this program assembles the line from its clauses,
 validates that the result is a single line of between 1 and 160
@@ -41,16 +41,14 @@ import sys
 from pathlib import Path
 
 # The line is built clause by clause so each beat is visible in the
-# source: the flat refusal, the reversal that he measured the couch
-# from the photo long ago, the Saturday appointment he sets without
-# asking, and the truck already loaded with tools and mother. The
-# signature rides on the last clause because Dad signs his texts
-# the way he signs a work order: after the plan, not before it.
-# The ellipsis before the reversal is the pause where Dad pretends
-# to reconsider a decision he made when the photo first arrived.
+# source: the flat compliment, the three photo diagnoses in one
+# breath, the missing kid who reinterprets the audit, and the
+# Saturday rescue Dad schedules without asking, tools in the truck
+# bed and mother in the passenger seat where she supervises both.
+# The signature rides on the last clause, after the plan is set.
 CLAUSES = [
-    "Not driving over to measure your couch from a photo.",
-    "...Already measured: won't fit.",
+    "Nice place.",
+    "Couch won't fit, sink's leaking, plant's dead, and you're not in it.",
     "Saturday 9am, tools loaded, mother riding shotgun. -Dad",
 ]
 
